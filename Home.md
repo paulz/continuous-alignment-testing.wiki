@@ -1,6 +1,7 @@
 Welcome to the continuous-alignment-testing wiki!
 
 [[Frequently Asked Questions]]
+  - [[PyCharm Setup]]
 
 [[Running the AI tests on CI]]
 
