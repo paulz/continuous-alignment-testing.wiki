@@ -1,3 +1,5 @@
+We use normal approximation to estimate success probability. Or could be failure probability, as they are simmetrical.
+
 We calculate margin of error ($\text{ME}$) following this formula, see [wikipedia](https://en.wikipedia.org/wiki/Binomial_proportion_confidence_interval#Problems_with_using_a_normal_approximation_or_%22Wald_interval%22)
 
 $\text{ME} = z \times \sqrt{\frac{\hat{p}(1 - \hat{p})}{n}}$
