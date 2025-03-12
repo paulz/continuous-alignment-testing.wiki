@@ -8,12 +8,8 @@ Recommended plugins:
 |RyeCharm|https://plugins.jetbrains.com/plugin/25230-ryecharm|uv package manager support|
 
 ### Working with UV
-```bash
-# Initialize dependencies
-uv sync
 
-# Run tests
-uv run pytest
+  1. Install uv, see [Installation Instructions](https://github.com/astral-sh/uv?tab=readme-ov-file#installation)
+  2. Create uv Interpreter for the project
 
-# Add packages
-uv add cat-ai
+<img width="533" alt="image" src="https://github.com/user-attachments/assets/062755a3-c0f8-4f9d-b715-84cf0a39f39e" />
