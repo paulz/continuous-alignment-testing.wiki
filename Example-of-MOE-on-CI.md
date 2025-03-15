@@ -2,6 +2,15 @@ Example of green 🟢 CAT because expected 97% success rate is met with 5 failur
 
 This is because 97% success is 3 errors out of 100, and according to our statistical calculations table, see [line 3 in this CSV][row-3-out-of100]
 
+Our test asserts that expected 0.97 is within margin of error from 5 failures out of 100:
+
+```python
+    failure_threshold = 0.97
+    assert generations <= 1 or is_within_expected(
+        failure_threshold, sum(not result for result in results), generations
+    ), f"Expected {failure_threshold} to be within the confidence interval of the success rate"
+```
+
 ## [CAT #154][cat-run154] - example test run
 
 Artifacts are saved here: [CAT-run-154-saved-here.zip](https://github.com/user-attachments/files/19256212/test-output-154.zip)
