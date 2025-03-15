@@ -1,5 +1,9 @@
 Example of green 🟢 CAT because expected 97% success rate is met with 5 failures out of 100 runs.
 
+This is because 97% success is 3 errors out of 100, and according to our statistical calculations table:
+
+https://github.com/thisisartium/continuous-alignment-testing/blob/333e99b54c72ef7e16850637ebea8974dc82255f/tests/snapshots/test_statistical_analysis/test_failure_rate_bar_graph/failure_rate_results.csv#L5
+
 https://github.com/thisisartium/continuous-alignment-testing/actions/runs/13866437782
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/d5bc754d-1bc8-40eb-a69f-43871882c3a1" />
