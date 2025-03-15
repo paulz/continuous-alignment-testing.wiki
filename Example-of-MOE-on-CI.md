@@ -1,6 +1,8 @@
 Example of green 🟢 CAT because expected 97% success rate is met with 5 failures out of 100 runs.
 
-This is because 97% success is 3 errors out of 100, and according to our statistical calculations table, see [line 3 in this CSV][row-3-out-of100]
+This is because 97% success is the same as 3 errors out of 100, and according to our statistical calculations table, see [line 3 in this CSV][row-3-out-of100]
+
+The expected range of errors is between 1 and 5. So the observed experiment measuring 5 failures is within expected range between 1 and 5 with 90% confidence.
 
 Our test asserts that expected 0.97 is within margin of error from 5 failures out of 100, see [statistical assertion][test-assert-statistically]:
 
