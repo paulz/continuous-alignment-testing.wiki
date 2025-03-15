@@ -13,3 +13,5 @@ $\text{ME} = 1.645 \times \sqrt{\frac{0.06 \times (1 - 0.06)}{100}} \approx 0.03
 Thus, with 90% confidence, the true proportion of false outcomes lies between 0.021 and 0.099.
 
 Meaning we have ~4% margin of error for 6 out of 100, so with 90% confidence we are in between 3 and 9.
+
+[Example of MOE on CI]
