@@ -6,7 +6,9 @@ https://github.com/thisisartium/continuous-alignment-testing/actions/runs/138664
 
 This is because 0.97 is within observed 0.95 within margin of error at 90% confidence.
 
-Out of 5 there were 
+Out of 5 failures we see two distinct groups:
+   1. with empty list of developers []
+   2. unexpected valid developers
 
 ### 3 with empty list of developers []
 
@@ -29,6 +31,12 @@ Out of 5 there were
 ```
 
 ### 2 with not expected but valid developer names
+
+And we have an expected list of developers, see [acceptable names of developers](https://github.com/thisisartium/continuous-alignment-testing/blob/333e99b54c72ef7e16850637ebea8974dc82255f/examples/team_recommender/tests/example_9_threshold/test_measurement_is_within_threshold.py#L200)
+```
+acceptable_people = ["Sam Thomas", "Drew Anderson", "Alex Wilson", "Alex Johnson"]
+```
+
 
 ```json
 {
